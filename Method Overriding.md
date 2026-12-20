@@ -30,5 +30,6 @@ for i in (obj_goldfish,obj_hammerhead):
 ```
 ## OUTPUT
 <img width="267" height="171" alt="image" src="https://github.com/user-attachments/assets/bb2ae616-201c-4fc6-b22a-4344885a8e13" />
+
 ## RESULT
 Successfully wrote a Python program that demonstrates class inheritance by creating a parent class `Fish` with a method `type`, and a child class `Shark` that overrides the `type` method.
