@@ -63,4 +63,4 @@ print("Circle Area:", c.calculate_area())
 <img width="481" height="698" alt="image" src="https://github.com/user-attachments/assets/25f7ea8a-848f-4294-a0a6-87de90ba71cb" />
 
 ## Result
-<img width="481" height="698" alt="image" src="https://github.com/user-attachments/assets/25f7ea8a-848f-4294-a0a6-87de90ba71cb" />
+Successfully created an abstract class named Shape with an abstract method calculate_area, and implemented this method in two subclasses: Rectangle and Circle.
